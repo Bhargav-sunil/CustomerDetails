@@ -1,5 +1,7 @@
 # User Management Dashboard
 
+**Live Link:** https://customer-details-seven.vercel.app/
+
 A full-stack CRUD (Create, Read, Update, Delete) application where users can be added, viewed, edited, and deleted from a dashboard.  
 
 ## 🚀 Features
