@@ -1,0 +1,123 @@
+.user-list {
+  padding: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.user-list h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #1f2937;
+}
+
+.user-list table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.user-list th,
+.user-list td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.user-list th {
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.user-list tr:hover td {
+  background: #f9fafb;
+}
+
+.user-list button {
+  margin-right: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.user-list button:nth-child(1) {
+  background: #3b82f6;
+  color: #fff;
+}
+.user-list button:nth-child(1):hover {
+  background: #1e40af;
+}
+
+.user-list button:nth-child(2) {
+  background: #f59e0b;
+  color: #fff;
+}
+.user-list button:nth-child(2):hover {
+  background: #b45309;
+}
+
+.user-list button:nth-child(3) {
+  background: #ef4444;
+  color: #fff;
+}
+.user-list button:nth-child(3):hover {
+  background: #991b1b;
+}
+
+@media (max-width: 768px) {
+  .user-list table,
+  .user-list thead,
+  .user-list tbody,
+  .user-list th,
+  .user-list td,
+  .user-list tr {
+    display: block;
+    width: 100%;
+  }
+
+  .user-list thead {
+    display: none;
+  }
+
+  .user-list tr {
+    margin-bottom: 1rem;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 0.8rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+
+  .user-list td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.6rem 0;
+    border: none;
+    border-bottom: 1px solid #f3f4f6;
+  }
+
+  .user-list td:last-child {
+    border-bottom: none;
+  }
+
+  .user-list td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #374151;
+  }
+
+  .user-list button {
+    margin: 0.3rem 0.2rem 0 0;
+    width: auto;
+  }
+}
